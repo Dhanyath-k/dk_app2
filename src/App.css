@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eaeaea;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #f5f5f5;
+  padding: 25px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 10px;
+  margin-top: 10px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+.home {
+  padding: 15px;
+  padding-bottom: 90px; /* 👈 increase this */
+}
+
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.product {
+  background: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* NEW */
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 12px;
+}
+
+/* PROFILE */
+.profile-page {
+  padding: 15px;
+  padding-bottom: 90px; /* 👈 increase this */
+}
+
+.profile-header {
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-section {
+  background: white;
+  margin-top: 10px;
+}
+
+.profile-item {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+}
+
+.bottom-nav button {
+  flex: 1;
+  background: #ddd;
+}
+
+/* ===== 🔥 LANDING PAGE UPGRADE (ONLY ADDITION) ===== */
+
+.landing {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(6px);
+}
+
+/* TITLE */
+.title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 18px;
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.start-btn {
+  padding: 14px 30px;
+  background: linear-gradient(45deg, orange, darkorange);
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+}
